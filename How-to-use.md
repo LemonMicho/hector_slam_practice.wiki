@@ -1,1 +1,5 @@
-Welcome to the hector_slam_practice wiki!
+In ROS
+
+1. roslaunch sweep_ros view_~
+
+2. roslaunch hector_mapping ~~.launch
